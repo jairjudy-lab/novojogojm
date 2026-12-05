@@ -1,0 +1,6 @@
+{
+  "name": "JM DRUMS CHALLENGE",
+  "description": "TOQUE. EVOLUA. TORNE-SE UMA LENDA. Plataforma musical, simulador realista de bateria acústica, desafios rítmicos, colecionismo e showroom oficial da JM DRUMS ABC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
